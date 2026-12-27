@@ -1,0 +1,8 @@
+services:
+  korean-vocab:
+    image: ghcr.io/1lqy1/korean-vocab:latest
+    ports:
+      - "18086:8080"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
